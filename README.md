@@ -14,7 +14,7 @@ Four Claude Code skills for building motion graphics and short videos as code.
 Copy any skill folder into `~/.claude/skills/` (or your project's `.claude/skills/`), then restart Claude Code.
 
 ```bash
-git clone https://github.com/OWNER/motion-skills.git
+git clone https://github.com/lucentiadigital/motion-skills.git
 cp -r motion-skills/motion-graphics ~/.claude/skills/
 ```
 
